@@ -64,7 +64,7 @@
     "test:types": "tsc"
   },
   "dependencies": {
-    "@elevenlabs/client": "^1.25.0",
+    "@elevenlabs/client": "^1.44.1",
     "@elevenlabs/elevenlabs-js": "^2.85.0",
     "@tanstack/ai-utils": "workspace:^"
   },
